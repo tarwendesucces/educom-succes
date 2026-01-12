@@ -1,0 +1,246 @@
+educom-succes/
+│
+├── index.html        (Accueil)
+├── apropos.html      (À propos)
+├── services.html     (Services)
+├── contact.html      (Contact)
+├── style.css
+└── images/
+    ├── fondateur.jpg
+<h2>Windegueta SAWADOGO</h2>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos – Educom Succès</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="images/logo-ebs.png" alt="Logo Educom Succès">
+        <span>Educom Succès</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>À propos d’Educom Succès</h1>
+</section>
+
+<section class="fondateur">
+    <img src="images/fondateur.jpg" alt="Fondateur Educom Succès">
+    <div class="fondateur-text">
+        <h2>Windegueta SAWADOGO</h2>
+        <h3>Fondateur – Responsable pédagogique</h3>
+        <p>
+            Educom Succès est une structure éducative et scientifique basée au Burkina Faso,
+            engagée dans la formation scolaire, scientifique, numérique et socio-économique.
+        </p>
+        <p>
+            Sa mission est de contribuer à la réussite éducative et sociale des apprenants
+            à travers une pédagogie contextualisée, innovante et inclusive.
+        </p>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Educom Succès (EBS) – Burkina Faso</p>
+</footer>
+
+</body>
+</html><h3>Fondateur – Responsable pédagogique</h3>    └── logo-ebs.png<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Services – Educom Succès</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="images/logo-ebs.png" alt="Logo Educom Succès">
+        <span>Educom Succès</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Nos services</h1>
+</section>
+
+<section class="fondateur">
+    <div class="fondateur-text">
+        <h2>Nos domaines d’intervention</h2>
+        <ul>
+            <li>Soutien scolaire et enseignement scientifique</li>
+            <li>Formation en intelligence artificielle et numérique</li>
+            <li>Infographie et montage vidéo</li>
+            <li>Création de contenu et marketing digital</li>
+            <li>Éducation sociale et socio-économique</li>
+        </ul>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Educom Succès (EBS) – Burkina Faso</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact – Educom Succès</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="images/logo-ebs.png" alt="Logo Educom Succès">
+        <span>Educom Succès</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Contactez-nous</h1>
+</section>
+
+<section class="fondateur">
+    <div class="fondateur-text">
+        <p>
+            Pour toute information, collaboration ou formation, contactez Educom Succès.
+        </p>
+        <p><strong>WhatsApp :</strong> 00226 54 78 71 47</p>
+        <p><strong>Email :</strong> tarwendesucces@gmail.com</p>
+        <p><strong>Pays :</strong> Burkina Faso</p>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Educom Succès (EBS) – Burkina Faso</p>
+</footer>
+
+</body>
+</html>body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #003366;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #003366;
+    padding: 15px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    padding: 60px 20px;
+    background: linear-gradient(to right, #003366, #0055aa);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: white;
+    color: #003366;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* FONDATEUR */
+.fondateur {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 50px 20px;
+    gap: 30px;
+}
+
+.fondateur img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.fondateur-text h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.fondateur-text h3 {
+    margin: 5px 0 15px;
+    color: #0055aa;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}educom-succes/
+│
+├── index.html
+├── style.css
+└── images/
+    ├── fondateur.jpg      ← votre photo (celle envoyée)
+    └── logo-ebs.png       ← logo Educom Succès
